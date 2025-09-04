@@ -137,9 +137,9 @@ setup(
     ext_modules=EXTENSIONS,
     cmdclass=COMMAND_CLASSES,
     python_requires=">=3.8",
-    install_requires=["protobuf>=4.21.1,<=4.21.12"],
+    install_requires=["protobuf>=4.21.1,<=6.32.0"],
     extras_require={
-        "dns-srv": ["dnspython>=1.16.0,<=2.3.0"],
+        "dns-srv": ["dnspython>=1.16.0,<=2.7.0"],
         "compression": ["lz4>=2.1.6,<=4.3.2", "zstandard>=0.12.0,<=0.19.0"],
         "gssapi": ["gssapi>=1.6.9,<=1.8.2"],
         "opentelemetry": [
